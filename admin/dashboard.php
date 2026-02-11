@@ -1,7 +1,6 @@
 <?php
 include '../page/header.php';
-session_start();
-if(!isset($_SESSION['is_admin'])){
+if(!isset($_COOKIE['is_admin'])){
     header('location:../auth/login.php');
     exit;
 }

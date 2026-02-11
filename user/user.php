@@ -4,7 +4,7 @@ include '../page/header.php';
 ?>
     <h1>welcome to user</h1>
     <?php
-    if(isset($_SESSION['is_admin'])){
+    if(isset($_COOKIE['is_admin'])){
         echo'
         <a href="../auth/logout.php" class="btn btn-primary">Logout</a>
         
